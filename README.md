@@ -26,11 +26,11 @@ Here are some ideas to get you started:
 <!--START_SECTION:waka-->
 
 ```txt
-Rust            18 hrs 22 mins        ███████████▒░░░░░░░░░░░░░   45.23 %
-Markdown        17 hrs 26 mins        ██████████▓░░░░░░░░░░░░░░   42.92 %
-Makefile        1 hr 57 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   04.83 %
-TOML            59 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.43 %
-Just            32 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.34 %
+Rust            19 hrs 17 mins        ███████████░░░░░░░░░░░░░░   44.18 %
+Markdown        19 hrs 13 mins        ███████████░░░░░░░░░░░░░░   44.07 %
+Makefile        2 hrs 28 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.67 %
+TOML            45 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.73 %
+Just            21 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.82 %
 ```
 
 <!--END_SECTION:waka-->
