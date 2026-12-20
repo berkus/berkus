@@ -26,11 +26,11 @@ Here are some ideas to get you started:
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown       12 hrs 52 mins        ████████████████▒░░░░░░░░   65.44 %
-Rust           3 hrs 29 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.77 %
-Other          1 hr 48 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.22 %
-Liquid         22 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.93 %
-MySQL          18 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.53 %
+Markdown       14 hrs 9 mins         █████████████████▓░░░░░░░   70.97 %
+Rust           2 hrs 18 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.58 %
+Other          2 hrs 12 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   11.08 %
+Liquid         22 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.90 %
+HTML           17 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.47 %
 ```
 
 <!--END_SECTION:waka-->
